@@ -39,6 +39,6 @@ python3 AHLH.py evaluate --prefix Sample \
     --alpha-tsv path/to/software/alphaTsv \
     --flagger-sif path/to/software/flaggerv1.1.0 \
     --ltr-finder-parallel path/to/software/LTR_FINDER_parallel \
-    --threads 20 --flagger_threads 4 --offline \
+    --threads 40 --flagger_threads 4 --offline \
     --activate_env ahlh-evaluate --kat-env kat --kat-threads 16 --kat-max-hours 24 \
     --resume --kat-recover-postplot

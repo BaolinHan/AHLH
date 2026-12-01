@@ -1,0 +1,40 @@
+# Linux x86_64; create with: conda env create -f environment.yml
+# This is a best-effort unified environment, not a guarantee that external
+# Flagger image, juicer/3d-dna, HapHiC, LTR_FINDER_parallel, BUSCO lineage data
+# or proprietary RepeatMasker libraries can be installed by Conda alone.
+name: ahlh
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python>=3.10,<3.14
+  - pip
+  - numpy
+  - pandas
+  - matplotlib
+  - portion
+  - hifiasm
+  - minimap2
+  - bwa
+  - samtools
+  - meryl
+  - winnowmap
+  - purge_dups
+  - ragtag
+  - kat
+  - busco
+  - yak
+  - genometools-genometools
+  - ltr_retriever
+  - repeatmasker
+  - blast
+  - hmmer
+  - bedtools
+  - bcftools
+  - whatshap
+  - mummer4
+  - gatk4
+  - samblaster
+  - seqkit
+  - java-jdk

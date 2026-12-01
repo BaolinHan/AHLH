@@ -1,0 +1,29 @@
+# Stage III (AHLH.py evaluate) only; Linux x86_64.
+# Create: conda env create -f environment.evaluate.yml
+# Then:   conda activate ahlh-evaluate
+# Uses a separately provided Flagger Singularity/Apptainer image (or sandbox),
+# alphaTsv, BUSCO lineage dataset and LTR_FINDER_parallel executable.
+# Package availability and solver compatibility must be verified on your cluster.
+name: ahlh-evaluate
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  # Flagger mapping and coverage preparation (Flagger itself runs in image)
+  - meryl
+  - winnowmap
+  - samtools
+  # KAT spectra-cn, BUSCO, HiFi-kmer QV
+  - kat
+  - busco
+  - yak
+  # LAI candidate detection and LTR_retriever supporting tools
+  - genometools-genometools
+  - ltr_retriever
+  - blast
+  - bedtools
+  - hmmer
+  - repeatmasker

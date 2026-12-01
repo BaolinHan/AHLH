@@ -27,7 +27,7 @@ AHLH exposes four subcommands:
 
 ## Requirements
 
-AHLH requires **Linux and Python ≥3.8**; Python 3.11 is recommended for Stage III. Reserve compute-node CPU, RAM, disk, and Java heap according to genome size and Hi-C/HiFi depth. **External software is not bundled with `AHLH.py`.** The Conda YAML files in the parent directory are best-effort specifications rather than tested lockfiles; install and validate each package on the target cluster. Use **`conda`** (no `mamba` requirement).
+AHLH requires **Linux and Python ≥3.8**; Python 3.11 is recommended for Stage III. Reserve compute-node CPU, RAM, disk, and Java heap according to genome size and Hi-C/HiFi depth. **External software is not bundled with `AHLH.py`.** The Conda YAML files in the parent directory are best-effort specifications rather than tested lockfiles; install and validate each package on the target cluster.
 
 ### Stage I — assemble
 

@@ -77,7 +77,7 @@ python3 AHLH.py check --module phase --activate_env /path/to/env
 python3 AHLH.py check --module evaluate --activate_env /path/to/eval-env
 ```
 
-Before the AHLH pipeline starts, the program performs a pre-check to verify that all dependencies are available before officially beginning execution, using Stage III as an example.
+Before the AHLH workflow starts, the program performs a pre-check to verify that all dependencies are available before officially beginning execution, using Stage III as an example.
 
 ```bash
     Checking switch-consistency tools in: /hpchdd/users/92024249/miniconda3/envs/ahlh-switch

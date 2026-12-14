@@ -71,7 +71,7 @@ cd LTR_retriever && echo -e "export PATH=\$PATH:$PWD/" >> ~/.bashrc
 
 ### Check whether the conda environment is working properly
 
-···bash
+```bash
 python3 AHLH.py check --module assemble --activate_env /path/to/env
 python3 AHLH.py check --module phase --activate_env /path/to/env
 python3 AHLH.py check --module evaluate --activate_env /path/to/eval-env

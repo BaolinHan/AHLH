@@ -27,7 +27,7 @@ conda env create -f environment.switch.yml      # smaller Stage III environment 
 
 ### External software and resources beyond the Conda YAML files
 
-After setting up the conda environment, you still need to download and install additional software for AHLH.py to run properly.
+After setting up the conda environment, you still need to download and install additional software for `AHLH.py` to run properly.
 
 #### Flagger
 
